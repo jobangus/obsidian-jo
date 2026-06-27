@@ -1,0 +1,31 @@
+---
+tags:
+  - career
+  - writing
+source:
+date: 2026-03-18T14:43:00
+updated:
+aliases:
+contexts: Career
+status: In Progress
+---
+
+Snapp Ocean Data Experience 
+	At Snapp Ocean Data Solutions, I designed and deployed a full-stack ocean data monitoring platform serving marine researchers and aquaculture operators. The system ingests sensor data (temperature, salinity, dissolved oxygen, and turbidity) collected via a robotic fish across two active sites, processing over 1,000 data points per day per site. I built the database schema and automated hourly data ingestion using cron jobs, developed a Python FastAPI backend to aggregate and serve the data, and created a React frontend with Mapbox and Recharts for real-time spatial and time-series visualisation. The platform is deployed on AWS, which enables operators and researchers to monitor ocean conditions remotely without being physically in the field.
+
+Project More Than Words
+	
+
+1 minute loom
+	brief introduction about me 
+		third year compsci student
+		passionate about identifying problems, ideating and executing them 
+	Things I have done 
+		Project More than Words
+		Data Dashboard @ Snapp
+	Why I am interested 
+		execution over theorising
+		AI is at the forefront of our 
+	A confident close (?)
+
+

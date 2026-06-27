@@ -1,0 +1,289 @@
+{
+  "main": {
+    "id": "8f51be79844fdb9f",
+    "type": "split",
+    "children": [
+      {
+        "id": "68abe457ca36c2f6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bcc99471cc85f16d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Clippings/How to Improve Yourself Right NOW (and Why) - Prof. Jordan Peterson.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "How to Improve Yourself Right NOW (and Why) - Prof. Jordan Peterson"
+            }
+          },
+          {
+            "id": "a5a6eb7179e92938",
+            "type": "leaf",
+            "state": {
+              "type": "obsidian-projects",
+              "state": {},
+              "icon": "projects-icon",
+              "title": "Projects"
+            }
+          },
+          {
+            "id": "10eb11e0c68d2420",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "100 Notes/Information for Job Applications.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Information for Job Applications"
+            }
+          },
+          {
+            "id": "5c1eef864bdc88f5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Clippings/Hermes Architecture EXPLAINED Memory, Context & Gateways.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Hermes Architecture EXPLAINED Memory, Context & Gateways"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1b71dcf62d30ae66",
+    "type": "split",
+    "children": [
+      {
+        "id": "8609f721bdc86f00",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3448859868c0c5a4",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "6471d049c8925e58",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "job",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "2855f4069baab29f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "14c2162a516258c3",
+    "type": "split",
+    "children": [
+      {
+        "id": "7054c42d04ee95fb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a3ff589128644bad",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Data Analysis to Understand the Community.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Data Analysis to Understand the Community"
+            }
+          },
+          {
+            "id": "4b7b31546235c220",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Data Analysis to Understand the Community.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Data Analysis to Understand the Community"
+            }
+          },
+          {
+            "id": "047f4e831cb2ddd5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "5a3e0163d9872bdd",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "ac367d92f31662df",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Data Analysis to Understand the Community.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Data Analysis to Understand the Community"
+            }
+          },
+          {
+            "id": "4e57404d4108a6cb",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 626.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian42-brat:BRAT": false,
+      "obsidian-projects:Open projects": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "10eb11e0c68d2420",
+  "lastOpenFiles": [
+    "100 Notes/First Understanding of Hermes Agent.md",
+    "Clippings/How to Improve Yourself Right NOW (and Why) - Prof. Jordan Peterson.md",
+    "100 Notes/Shaping my Identity for my 20s.md",
+    "Clippings/Hermes Architecture EXPLAINED Memory, Context & Gateways.md",
+    "Clippings/This is How Jordan Peterson Would Have YOU Impact the Whole Damn World!.md",
+    "[[.md",
+    "[[How.md",
+    "How.md",
+    "UCentric Job Description.md",
+    "Clippings",
+    "100 Notes/Microsoft Student Accelerator - Tools, CV, Interview.md",
+    "100 Notes/Inner Workings of My Mind.md",
+    "100 Notes/Bluesky and Jetstream Pipelining.md",
+    "Zentrix Job Description.md",
+    "100 Notes/Practise behavioural interview.md",
+    "Maincode Job Description.md",
+    "100 Notes/Data Analysis to Understand the Community.md",
+    "100 Notes/Becoming more Loving.md",
+    "Crushing.md",
+    "100 Notes/Retrieval Augmented Generation Research.md",
+    "100 Notes/What do other people actually think about me.md",
+    "Reflections/Soul Crushing.md",
+    "0 Todos/Leetcode Collection.md",
+    "100 Notes/2 The Computer Science of Concurrency - The Early Years.md",
+    "100 Notes/A tool that lets you actively consume media instead of passively.md",
+    "100 Notes/Badminton Analyzer.md",
+    "100 Notes/Crushing and Ubermensch.md",
+    "Untitled.base",
+    "Untitled.canvas",
+    "Pasted image 20260305223321.png",
+    "Pasted image 20260305223815.png",
+    "Attachments/Pasted image 20260602180435.png",
+    "Attachments/Pasted image 20260602185001.png",
+    "Attachments/Pasted image 20260602180258.png",
+    "Attachments/Pasted image 20260410024132.png",
+    "Pasted image 20260305222906.png",
+    "Pasted image 20260305224043.png",
+    "Pasted image 20260305223916.png",
+    "Pasted image 20260305223840.png",
+    "Templates",
+    "Reflections",
+    "Attachments",
+    "Archive/FIT 1008/Question Bank",
+    "Archive/Year 2 Sem 1",
+    "Archive/FIT 1008",
+    "Archive",
+    "899  Random Daily thoughts"
+  ]
+}

@@ -1,0 +1,32 @@
+---
+tags:
+  - journal
+source:
+date: 2024-01-11T14:57:00
+updated: 2026-04-11T14:57:00
+---
+#psych/failure 
+2024-01-11  
+Failed to get into Music Club. Some improvements could be made such as clearer and more concise speech patterns. Preparing for interview questions. Having a better sense of what to expect. For example, I should know what they want from me for a specific role. Being generally more amiable because I sound very dry with strangers and I don't do it on purpose, now I genuinely want to communicate that I am friendly and some you could approach. 
+
+Dislike the fact that I might be missing out on a good social life and possible encounters with crushes. I could try other clubs. But music club would have been my most preferred cuz I feel like music is easy to bring people together and just vibe. Like when someone plays for someone else, it is quite romantic. I would have to proactively search for other clubs and committees to join. perhaps theatre club. 
+
+2024-01-26
+Failed to get into MUSA soit department. Not surprised by this one because I had no expectations of it. I wrote whatever I could think of in the application. Some things I liked from my interview is that I think my voice was loud and clear. The content is another thing. I think the way I answer it is a little too descriptive and not introspective. I only end with the introspective part. Obviously you need to describe the situation well. I may also not be hitting the right kind of ideas. As in, my choices of koko isn't really the issue but the personality that I give off may not be ideal for them to work with. Since its student ran, its not the same as a job. Well, to be fair, MUSA is a pretty serious association so my interview isn't entirely bad. 
+
+2024-01-?? 
+Failed to get into Mental Health ambassadors which honestly I fully accept, I know I was not experienced in the role. I think I don't feel that strongly about joining this because a friend is not joining with me. I for some reason place a lot of desire to join when it is a girl whom I'm close/somewhat close to. I don't know why, I don't feel horny about it, perhaps it really is just hormones, feelings of attraction, etc. It is always gonna be there I feel. The girl in music is a different case tho, she has a bf, and I never felt wanting to 'get' her. But her personality is shockingly way too good to me, even if I dont vibe with her the best compared to all her friends I assume. She's genuinely too nice, insanely thoughtful, and seems not a tad bit insecure about what people think about her. I mean all of this are just great qualities that every person would want in a partner and yet it is a very scarce personality. So obviously I'm like wow. She is magnetic, and probably charming. So really, I'm just appreciating what good person she is. I don't feel any horniness at all for her. I guess why I am talking so much about her is because I always get afraid at shit that I DONT think is what I believe BUT people might assume so(It's a lot less now but it waivers). She is my ex's best friend. I think that's enough reason to feel weird about it. I guess it's like an intrusive thought, like what if you end up together, It's not what I want, but for some reason my mind thinks about it. Perhaps also it is because she is insanely cool, like way too cool. I think I'm putting her on a pedestal but how it relates to me is that she represents a strong desire from me to be friends with. 
+
+And the girl can't just be hot, I need to vibe with them, and there is a list in my head of things that I would look for unconsciously. I think one of them is clearly the "cina" type of girl. In some sense what I think about is true, but it is still a stereotype. I am boxing people into a category that seamlessly fits into my world view. It is the seamlessness of it that's problematic. It can't be that easy to understand people. I think you can get a sense of uniqueness and individuality in people once you have talked to them long enough. Well maybe not guys cuz a lot of them suck at expressing themselves. I'm no different to some extent. Though, If I am close with someone I definitely will. 
+
+Anyways it is still a failure because I was not prepared for the interview lmao. I don't know what else I could have done given that I am not experienced at the role that I am interviewed for (secretary). 
+
+2024-04-01
+
+So I somehow got kicked out of MUMTEC. I am quite confused but mostly feel very unwell because it feels like failure and like social ostracization. Cuz this is student led and they made that decision to do it. I am also glad because I am probably gonna leave monash for australia. It feels really embarrassing because I have already gotten to know my team members. And its like I'm gonna have to say something to them. Life has really gotten tough at the uni level. before A levels, there was virtually zero stakes, or atleast it wasnt that hard. It was easy to achieve the things that I wanted. Now I am competing with people that are just as good as me I think. 
+
+I think there are things I could have improved on and it is probably this that I didn't do well. I wasn't proactive. I kinda let the others make the decision. I didn't really participate in the meetings. Yeah, I was basically quite laxed. I never came prepared for the meetings or any discussions. I was not in the mindset of being aware of what I am suppose to do. 
+
+My ego feels hurt. It makes me feel like Im not good enough. Or like I could have prevented it, because if I had set my mind to it, I believe I could have done something about it. I am feeling quite perfectionist right now. I can't accept that may be the world might just fuck me up for having done nothing wrong. IDK whats worth doing. It all ties to whether it helps me in my future prospects. That being career oriented stuff. idk. 
+
+What does it mean to be a president? fuck me man. Thinking about all this stuff just pains me. because I'm not making progress. But all this leadership shit feels like an idealisation. I don't truly know deeply what it means to be a leader. I have a vague sense of seems right. But I don't truly why I want to be a good leader. I just know that it is important. Losing this role makes it seem like I'm not building myself up properly. I'm feeling alot this past week, let me calm down first. 

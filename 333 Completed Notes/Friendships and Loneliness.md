@@ -1,0 +1,24 @@
+---
+tags:
+  - psych/loneliness
+source:
+date: 2026-06-11T21:09:00
+updated: 2026-06-12T19:31:00
+aliases:
+contexts: Personal
+status: In Progress
+---
+For the longest time, I have felt like the floater friend in my friend group with the MATT friends (Jackie, Sam,  Chloe, Thanish). In every friend group I have been a part of, it has always felt equal, or I had a favourite/good friend to talk to. Another thing with those is that I could freely talk about the stuff I am interested in as well. 
+
+I don't actually feel close to them at all. The closest would be Sam. Previous friendships were built on shared interest, and I don't really know whats the common thing that ties us all together. Another thing I disliked is how Jackie is the centre of attention in this. I mean, I guess in every friend group there is the one that talks the most, so it isn't necessarily a bad thing. So maybe it feels like I can't connect with Jackie instead, because it seems to me that all jackie wants to do is talk about himself, or some strange encounter he had yesterday. It is also perhaps that if I talk about what I wanna talk, hes energy has a stark contrast to when he passionately talks about his own interest. 
+
+Chloe also rather talk to jackie or sam perhaps. She is also shy? I, for some reason, would be shy to a shy person as well. No, that isn't always the case. No, most of my friends are like quieter than me, the ones I consider good friends. So its more like the lack of reciprocity. And its not that I am boring, I think. It could be, it could also be me just not vibing with her. Why not vibe? well, idk maybe she thinks I'm cringe. Or maybe I seem too be forcing conversations? well I know I have tried doing that. I kinda stopped though. Perhaps I act awkward. Perhaps I don't maintain a conversation. Or perhaps it has been unspokenly established that we don't converse well, or its just at that point at the moment. Why do I care so much? I mean, I can say that I am crushing on her, but even that is like not even me though, because I don't really know her either. So is it a need to be desirable? I wouldn't do this to a guy. And I think its just towards a girl that's pretty. Something to proof myself? Yeah no, I don't have a good reason to like her anyway. It's probably I just like looking at her. I don't know if I am ashamed of it. In a way, it is lust. But there is a part of me that knows this isn't "me". 
+
+Sam seems chill. I think she's the most open person and it's nice that shes available to me. I don't really know how much do I mean to her tho. I mean, I live across her so thats why it's easy for me to ask to hangout. I am glad that she is willing to listen to me. Last sem, I also think I would consider being the closest to her too, and I think its cuz she acts like a guy. Yeah, I am fine with her because she actually reciprocates in the friendship. But I don't know, I can't say that she's fun to hang out with. I mean she is, but there is something that I don't like about all of this. One thing is the amount of nervous energy from everyone. Everyone's stress also makes me stressed. 
+
+Another driving factor is feeling lonely in Australia. I think a big thing is not having a core friend group that we can actually grow together. Everyone else has other people to depend on or is depending on themselves. Actually, it's not that different in Malaysia, so maybe this is a different emerging need living abroad. Or maybe, having everyone vent about their worries, or being vulnerable, makes me care about them a lot more, but then I expect to be able to hang out with them constantly, and maybe there's a part of me that ones to help them? Could a big part of it is just having female friends just make me need to care more? I mean I don't have to care to the level with my male friends (maybe I should). But why would I care more about women friends more? 
+
+I think I am not getting something. I need to view this in another lens, and also get some rest to explore this more. 
+
+---
+My mood would change if someone I wanna hang out with turns me down. I think it is an appropriate reaction, but what do I do with this emotion? So it seems like Chloe doesn't wanna hang out as much in my head. I mean I do consider her a friend and I think she does as well. Partly because I am still in her close friends list (is that a good metric?) There's also a lot of that neediness that I dislike about myself. Like, I don't like it when its from someone I'm also tryna avoid, like Jena. Maybe its because of the weird micro flirts? perhaps so. Yeah maybe that's why. New hypothesis is to just treat her completely as a friend. So treat her like Sam, without the insults tho. 

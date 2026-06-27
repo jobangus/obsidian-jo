@@ -1,0 +1,4 @@
+
+Question 2: Extended bad character preprocessing 1. Describe using pseudocode, or otherwise, how to perform the preprocessing required for the extended bad character rule. Begin with the 2D array approach suggested above. Hint: you should use dynamic programming. 2. Explain how you could store the Rk(x) values in a more space efficient manner and discuss how this would impact the time complexity of the search phase. Hint: do we need to explicitly store the whole 2D array?
+
+Question 3: Bad character implementation issues At first glance it would appear that our extended bad character rule elegantly handles all of the cases that might arise when performing exact pattern matching, but what happens if we find an occurrence of the pattern in the text? What would be the bad character in this case, and how many places is it safe to shift the pattern by? Note: This is not an issue in Boyer-Moore as it is handled by the good suffix rule.

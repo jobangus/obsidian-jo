@@ -1,0 +1,18 @@
+---
+tags:
+  - psych/personality
+  - journal
+source:
+date: 2024-07-17T15:00:00
+updated:
+---
+
+So I wanna try and change a lot of my personality. What I learned from Dr K, is that personality is very different from an identity. It is basically how you react to a given situation, what's your internal emotion towards the situation, your reaction, and the action that you take towards that situation. There is a bear and one person would think that it is cute, and go towards it to pet it, whereas another person would think its scary and back off. It is essentially choice. Well, a series of choices that became your personality.
+
+How I am going to do this is that I will probably be writing all my reaction and actions and preferred actions that I would want to take over the course of the year. With time, I believe I should change my reactions and actions. Further, I think it is a good way to introspection into shame/shyness/embarrassment. 
+
+For example, I joined the music clubs mingle night, the game was to sing the song with the word chosen. My biggest reason not to participate is that my singing sucks. Its a very common response. But I would like to think that I would be a better person if I could do it. It is like conquering fear or anxiety, and could put into perspective exactly what is it that I'm scared and how true my perception really is. If I did sing today, in the moment I would be embarrassed if I missed a note. Actually if someone like me did it, I would honestly admire that persons bravery to just not give a shit even though it might suck. In all realities it would obviously be classified as bad singing, but it is not like it is the end of the world. If I were that person, I would be enjoying it, I would be happy, I would feel like I am part of this event/community of people and I would feel that I am welcomed for trying. 
+
+How I would want to react is to acknowledge that my singing isn't the best but that it doesn't make me a lower being compared to other people. I would just want to be neutral. If I somehow the motivation to do it, I could do it. That motivation is most probably if I am with friends. Can I have fun even if I don't feel connected to the whole group of people? Cuz it felt like there's 100 people, and I would only do it if I knew everyone. I wouldn't want to do it just cause theres too many people. If it were a smaller group I might. I want to do this just to prove to myself that I can be a sociable person. Yeah. It is all about that. I may not want it in the future, but I just want to have the confidence that I can in fact do it, just because I say that I can. I think once I have done it a few times, I won't have to do it anymore, because I mostly wouldn't enjoy it any further. But at the end of the day, a lot of this is just my perception of things, and that I can literally just do it and the world would just move on. Well only if I view myself from a third person perspective. saying "I" has special meaning compared to "anyone". "I" belongs to an identity. It conveys a set of beliefs and rules and logic to a world that "makes sense." If I really just anyone else, it wouldn't matter. What I wants to do is to prove to myself that I can do it. I'm not sure this line of reasoning is good. Having reason is important though, cuz it would basically mean that it does matter. But yeah in the grand scheme of things it would be just a thought that would fade, a collective memory that would fade in a day. Maybe the worst would happen, but I can just choose not to be affected by it perhaps. It is really hard not to feel affected because of myself. It is interesting how my mind and ego tells me all these things. All the logic is telling me that it should affect me. 
+
+---- 

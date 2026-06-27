@@ -1,0 +1,111 @@
+{
+  "version": 2,
+  "projects": [
+    {
+      "fieldConfig": {},
+      "defaultName": "",
+      "templates": [
+        "Templates/Project View Management Template.md",
+        "Templates/Core Properties Template.md"
+      ],
+      "excludedNotes": [],
+      "isDefault": false,
+      "dataSource": {
+        "kind": "folder",
+        "config": {
+          "path": "100 Notes",
+          "recursive": false
+        }
+      },
+      "newNotesFolder": "",
+      "views": [
+        {
+          "config": {
+            "groupByField": "status"
+          },
+          "filter": {
+            "conjunction": "and",
+            "conditions": [
+              {
+                "field": "contexts",
+                "operator": "is",
+                "enabled": true,
+                "value": "Career"
+              }
+            ]
+          },
+          "colors": {
+            "conditions": []
+          },
+          "sort": {
+            "criteria": []
+          },
+          "id": "073d5486-f10b-41e6-8e68-7249e91664eb",
+          "name": "Board",
+          "type": "board"
+        }
+      ],
+      "id": "74d081eb-b4e7-473c-9f52-5fd1cbc1022e",
+      "name": "Career"
+    },
+    {
+      "fieldConfig": {},
+      "defaultName": "",
+      "templates": [
+        "Templates/Core Properties Template.md",
+        "Templates/Project View Management Template.md"
+      ],
+      "excludedNotes": [],
+      "isDefault": false,
+      "dataSource": {
+        "kind": "folder",
+        "config": {
+          "path": "100 Notes",
+          "recursive": false
+        }
+      },
+      "newNotesFolder": "",
+      "views": [
+        {
+          "config": {
+            "groupByField": "status"
+          },
+          "filter": {
+            "conjunction": "and",
+            "conditions": [
+              {
+                "field": "contexts",
+                "operator": "is",
+                "enabled": true,
+                "value": "Personal"
+              }
+            ]
+          },
+          "colors": {
+            "conditions": []
+          },
+          "sort": {
+            "criteria": []
+          },
+          "id": "750e27ad-1f2b-4c78-9f5b-297f591a9fcc",
+          "name": "Board",
+          "type": "board"
+        }
+      ],
+      "id": "ac4a1101-63f4-493f-9567-158f6728734b",
+      "name": "Personal"
+    }
+  ],
+  "archives": [],
+  "preferences": {
+    "projectSizeLimit": 1000,
+    "frontmatter": {
+      "quoteStrings": "PLAIN"
+    },
+    "locale": {
+      "firstDayOfWeek": "default"
+    },
+    "commands": [],
+    "linkBehavior": "open-editor"
+  }
+}

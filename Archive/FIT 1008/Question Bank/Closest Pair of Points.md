@@ -1,0 +1,12 @@
+#cs/dsa
+
+
+
+
+
+
+
+
+
+### References
+1. https://www.geeksforgeeks.org/closest-pair-of-points-using-divide-and-conquer-algorithm/
