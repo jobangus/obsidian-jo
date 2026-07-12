@@ -29,3 +29,10 @@ Project More Than Words
 	A confident close (?)
 
 
+CV 
+	Tell me about yourself
+		what im interested in ... eg. low level 
+		I enjoy 
+		In the past in this internship I used this technology to create this and this, the purpose. 
+		In monash, I was very active 
+		
