@@ -35,4 +35,12 @@ CV
 		I enjoy 
 		In the past in this internship I used this technology to create this and this, the purpose. 
 		In monash, I was very active 
+
+Games Programming class 
+Portfolio
+	Abstract 
+		Utilizing the Unreal engine api
+		Characters, Enemies, Controllers, AI behaviour tree, spawners
+		Events to create a progression system 
+		physics interactions
 		
