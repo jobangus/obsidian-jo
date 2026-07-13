@@ -43,4 +43,14 @@ Portfolio
 		Characters, Enemies, Controllers, AI behaviour tree, spawners
 		Events to create a progression system 
 		physics interactions
-		
+			projectiles 
+			aoe effects (overlapping sphere)
+
+What did I do? I developed a moba style game utilizing the unreal engines api. 
+how did I do it? I have characters/enemies and I developed abilities for them to use, e.g.: projectile, spawning, movement abilities like dash. created a modular ability meant for mobas, e.g.: point and click or direction facing. 
+
+AI I needed to understand the state, a simple one is distance to player, another is the player itself. 
+
+Progression system uses event-driven architecture. player gains exp. On level up, enemy difficulty increases, but players also gain or can upgrade abiltities. 
+
+widgets for user interface. HUD, upgrade menu. 
