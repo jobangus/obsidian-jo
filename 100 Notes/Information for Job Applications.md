@@ -54,3 +54,7 @@ AI I needed to understand the state, a simple one is distance to player, another
 Progression system uses event-driven architecture. player gains exp. On level up, enemy difficulty increases, but players also gain or can upgrade abiltities. 
 
 widgets for user interface. HUD, upgrade menu. 
+
+smart pointer equivalents in unreal engine, consider checking how pointers are managed in unreal, perhaps through uproperty. 
+
+potential talking point for optimization, how to optimize for update distance? 
