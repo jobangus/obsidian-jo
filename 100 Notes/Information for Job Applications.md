@@ -31,6 +31,7 @@ Project More Than Words
 
 CV 
 	Tell me about yourself
+		Im Daniel, Bachelor of Computer Science student at Monash University 
 		what im interested in ... eg. low level 
 		I enjoy 
 		In the past in this internship I used this technology to create this and this, the purpose. 
@@ -64,3 +65,12 @@ Questions for interviewer
 1. What does it take to succeed at [your company]
 2. Is there anything else that I did not elaborate clearly?
 3. Whats the culture like? 
+
+
+Motivations for joining Grab
+I always had interest in building apps that solve a problem for a user. For example (Assistive vision tool), and I want to work with a team that develops and improves user experience one of the biggest apps in southeast asia that serves millions users 
+
+Besides that, I think this would be a step up from my previous internship where I will learn how a team may develop functionality at a large scale, dealing with petabytes of data, particularly I am excited to develop functionality for grab's food delivery and supermarket platform. 
+
+Expectation
+What is it 
