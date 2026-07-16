@@ -58,3 +58,9 @@ widgets for user interface. HUD, upgrade menu.
 smart pointer equivalents in unreal engine, consider checking how pointers are managed in unreal, perhaps through uproperty. 
 
 potential talking point for optimization, how to optimize for update distance? 
+
+
+Questions for interviewer
+1. What does it take to succeed at [your company]
+2. Is there anything else that I did not elaborate clearly?
+3. Whats the culture like? 
